@@ -15,9 +15,10 @@ previewVideo: "/assets/videos/thumbs/una-mano.mp4"
 previewPoster: "/assets/videos/thumbs/una-mano.jpg"
 homeGroup: building
 appIcon: "/assets/img/app-icons/una-mano.png"
-linkLabel: "app store"
+linkLabel: "website"
 teaser: "an iPhone keyboard that follows your thumb"
-liveUrl: "https://apps.apple.com/nl/app/una-mano-one-hand-keyboard/id6803099666"
+liveUrl: "https://unamanokeyboard.com"
+appStoreUrl: "https://apps.apple.com/app/id6803099666"
 ---
 
 <video class="project-video project-video--portrait" controls muted playsinline preload="metadata" poster="/assets/videos/una-mano-in-action-poster.jpg" aria-label="A person moving the una mano iPhone keyboard closer to their thumb.">
@@ -71,10 +72,12 @@ For me, that is the encouraging part: a personal frustration, a clear product de
 
 ## Free to download, with more flexibility in Plus
 
-una mano is free to download and use. The free version lets you choose a typing layout and move the keyboard with the position button. Everyone can try every Plus feature free for 14 days; no plan starts automatically when that preview ends.
+una mano is free to download and use. The free version lets you choose a typing layout, move the keyboard with the position button, make the keys narrower or wider, and save 3 quick texts: phrases you type often, added with one tap. Everyone can try every Plus feature free for 14 days; no plan starts automatically when that preview ends.
 
-Plus is for people who want to move the keyboard with a swipe, keep multiple typing layouts active, use Motion Switch, or choose a different app icon. Monthly, yearly, and lifetime options are available in the app.
+Plus is for people who want to move the keyboard with a swipe or a deliberate tilt, switch between typing layouts while they type, keep up to 50 quick texts, or choose a different app icon. Monthly, yearly, and lifetime options are available in the app.
+
+Since launch, una mano has kept improving: 13 typing layouts, the app in 23 languages, and small things that make it feel at home, like holding Delete to remove whole words. You can follow every update at **[unamanokeyboard.com](https://unamanokeyboard.com/updates/)**.
 
 I made una mano for the hand you have free. I hope it makes the little one-handed moments in your day feel a little less awkward.
 
-👉 **[Download una mano free on the App Store](https://apps.apple.com/nl/app/una-mano-one-hand-keyboard/id6803099666)**
+👉 **[Download una mano free on the App Store](https://apps.apple.com/app/id6803099666)**

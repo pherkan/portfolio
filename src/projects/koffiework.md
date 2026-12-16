@@ -1,7 +1,7 @@
 ---
 title: "Building Koffiework: Where Coffee Snobs Meet Digital Nomads"
 date: 2025-09-25T10:56:03.530Z
-summary: "Koffiework started from a personal frustration of finding great coffee spots abroad that also welcome laptops—and turned into a crowd-sourced platform connecting coffee lovers and digital nomads."
+summary: "Koffiework started from a personal frustration of finding great coffee spots abroad that also welcome laptops—and turned into a crowd-sourced website and iPhone app connecting coffee lovers and digital nomads."
 metaDescription: "Discover how Koffiework was built: a crowd-powered guide for coffee enthusiasts and remote workers to find cafés that serve great coffee and welcome laptops. Learn more at https://koffie.work"
 previewImage: "/assets/img/koffiework/koffiework_preview.jpg"
 previewImageAlt: "Man in café booth with pixel-art Koffiework logo overlaid on laptop and table."
@@ -16,6 +16,7 @@ appIcon: "/assets/img/app-icons/koffiework.png"
 linkLabel: "koffie.work"
 teaser: "find laptop-friendly specialty coffee cafés"
 liveUrl: "https://koffie.work"
+appStoreUrl: "https://apps.apple.com/app/id6759250808"
 ---
 
 <picture>
@@ -117,6 +118,18 @@ With the MVP live, I can now validate assumptions with real usage. My immediate 
 
 ---
 
+## Update: Koffiework is now on iPhone
+
+Since this post, Koffiework has grown from a website into a website and an iPhone app. The app went live on the App Store on 12 April 2026.
+
+In the app you can search by city or near you, and see at a glance whether laptops are welcome, and how we know: from the café owner, from visitors, or from our own checks. You can check in, write reviews, add missing cafés, follow local guides, and make your own café maps for your city, a trip, or your routine.
+
+The platform now lists more than 2,700 cafés in over 560 cities across 52 countries.
+
+👉 **[Download Koffiework on the App Store](https://apps.apple.com/app/id6759250808)**
+
+---
+
 ## The journey continues  
 ![Homepage of Koffiework showing search bar and community-rated cafés from multiple cities.](/src/assets/img/koffiework/koffiework_7.jpg)
 
@@ -124,6 +137,6 @@ Koffiework sits for me at the crossroads of personal passion and product thinkin
 
 Whether it grows into a global platform or stays niche, it has already transformed how I think and work as a product manager. It’s a reminder that frustration can be the start of opportunity.  
 
-👉 If you’re a coffee enthusiast, digital nomad, or just tired of bad “koffie”, check out **[Koffiework](https://koffie.work)** and add your favorite café.  
+👉 If you’re a coffee enthusiast, digital nomad, or just tired of bad “koffie”, check out **[Koffiework](https://koffie.work)** or **[get the iPhone app](https://apps.apple.com/app/id6759250808)** and add your favorite café.  
 
 Built with lots of love and… you guessed it: coffee.

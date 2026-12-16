@@ -46,7 +46,11 @@ module.exports = function (eleventyConfig) {
       return false;
     }
 
+    // Pages without their own URL (such as the external links) have no place in the sitemap
     const url = page.url || '';
+    if (!url) {
+      return false;
+    }
     const excludedPrefixes = ['/admin/', '/bbq/', '/iftar2026/', '/project-tags/', '/tags/'];
     return url !== '/404.html' && !excludedPrefixes.some((prefix) => url.startsWith(prefix));
   });

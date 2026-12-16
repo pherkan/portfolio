@@ -1184,9 +1184,15 @@ main:has(> .home-page) {
   }
 }
 
-.home-building__live {
-  margin-top: auto;
+.home-building__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: auto 0 0;
   padding-top: 0.5rem;
+}
+
+.home-building__live {
   font-size: var(--font-size-small);
   font-weight: 600;
 }

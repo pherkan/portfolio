@@ -104,8 +104,15 @@ section: home
           {% endif %}
           <h3 class="home-building__title"><a href="{{ project.url | url }}">{{ project.fileSlug | replace('-', ' ') }}</a></h3>
           <p class="home-building__teaser">{{ project.data.teaser or project.data.summary }}</p>
-          {% if project.data.liveUrl %}
-            <a class="home-building__live" href="{{ project.data.liveUrl }}" target="_blank" rel="noopener">{{ project.data.linkLabel }} ↗</a>
+          {% if project.data.liveUrl or project.data.appStoreUrl %}
+            <p class="home-building__links">
+              {% if project.data.liveUrl %}
+                <a class="home-building__live" href="{{ project.data.liveUrl }}" target="_blank" rel="noopener">{{ project.data.linkLabel }} ↗</a>
+              {% endif %}
+              {% if project.data.appStoreUrl %}
+                <a class="home-building__live" href="{{ project.data.appStoreUrl }}" target="_blank" rel="noopener" aria-label="{{ project.fileSlug | replace('-', ' ') }} on the App Store">app store ↗</a>
+              {% endif %}
+            </p>
           {% endif %}
         </div>
       </article>

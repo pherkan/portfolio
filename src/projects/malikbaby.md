@@ -1,8 +1,8 @@
 ---
 title: "Malikbaby: a shared feed tracker we built for ourselves"
 date: 2026-10-21T10:00:00.000Z
-summary: "When the free baby-tracking app we used became a $10-per-month subscription, I built Malikbaby: a free shared feed tracker for parents and caregivers."
-metaDescription: "Malikbaby is a free shared feed tracker for parents and caregivers. It started as a weekend project after the app we used became a paid subscription."
+summary: "When the free baby-tracking app we used became a $10-per-month subscription, I built Malikbaby: a free shared feed tracker for parents and caregivers, now on the web and iPhone."
+metaDescription: "Malikbaby is a free shared feed tracker for parents and caregivers, on iPhone and the web. It started as a weekend project after the app we used became a paid subscription."
 previewImage: "/assets/img/malikbaby/malikbaby-opengraph.jpg"
 previewImageAlt: "A parent bottle-feeding a baby on a sofa in a sunlit living room."
 ogImage: "/assets/img/malikbaby/malikbaby-opengraph.jpg"
@@ -18,6 +18,7 @@ appIcon: "/assets/img/app-icons/malikbaby.png"
 linkLabel: "malikbaby.com"
 teaser: "a free shared feed tracker for parents"
 liveUrl: "https://malikbaby.com"
+appStoreUrl: "https://apps.apple.com/app/id6826172148"
 ---
 
 <img src="/assets/img/malikbaby/malikbaby-opengraph.jpg" alt="A parent bottle-feeding a baby on a sofa in a sunlit living room." width="1200" height="630" loading="eager" decoding="async">
@@ -62,14 +63,25 @@ It is a tiny decision. But those tiny decisions are exactly why making your own 
 
 <img src="/assets/img/malikbaby/malikbaby-app-dashboard.png" alt="The Malikbaby mobile dashboard for the test household, showing a latest bottle feed, daily totals, recent activity, and the bottom navigation." width="824" height="1830" loading="lazy" decoding="async">
 
-## Free to use on any device
+## Now on iPhone too
 
-What started as a simple tool for us has grown into a proper web app that other parents and caregivers can use too. Malikbaby is fully working and free to use on any device with a browser.
+What started as a simple tool for us has grown into a proper app that other parents and caregivers use too. The web app came first. On 24 November 2026, the native iPhone app followed on the App Store.
 
-Malikbaby lets a household keep one shared feed log. You can add bottle feeds, breastfeeding sessions, pumping entries, and diaper changes, then see updates from another device without passing a phone around.
+Malikbaby lets a household keep one shared log. You can add bottle feeds, breastfeeding sessions, pumping entries, and diaper changes, and new entries appear on the other phones right away, without passing a phone around.
 
-I may add optional paid features later, perhaps deeper insights or an AI chat feature, but the core feed tracking should stay useful on its own.
+The iPhone app adds the things a browser can't do well:
 
-If you are a parent or parent-to-be looking for a simple way to track feeds, give it a try at **[malikbaby.com](https://malikbaby.com)**.
+- **Widgets** on the Home Screen and Lock Screen that show how long ago your baby last fed.
+- **Feed reminders** before the next feed, at times you choose (part of Plus).
+- **Invites by link or QR code**, so a partner, grandparent, or nanny joins the same log in seconds.
+- **A breastfeeding timer** that keeps running when you lock your phone.
 
-The native iPhone app is also in the works as I write this.
+It works in 22 languages, on iPhone, iPad, and the web, all with the same account.
+
+## Free, with an optional Plus
+
+The core of Malikbaby stays free: logging, sharing with your household, today's overview, and exporting your data. Since late November there is also **Malikbaby Plus**, an optional purchase for people who want more: extra children, feed reminders, longer insights and history, and app icons. One purchase covers the whole household.
+
+If you are a parent or parent-to-be looking for a simple way to track feeds together, give it a try.
+
+👉 **[Download Malikbaby on the App Store](https://apps.apple.com/app/id6826172148)** or use it in your browser at **[malikbaby.com](https://malikbaby.com)**.

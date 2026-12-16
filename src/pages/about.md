@@ -23,11 +23,15 @@ before Exact, i spent more than six years at **[Envision](https://letsenvision.c
 
 i worked across **smartglasses**, **mobile apps**, **computer vision**, **LLMs**, and **conversational AI**, helping turn the visual world into speech and making technology more usable for more people.
 
-## koffiework
+## apps i build on the side
 
-next to my work, i’m building **Koffiework**: a platform for discovering laptop-friendly cafes and specialty coffee spots.
+next to my work, i build and run my own apps end to end, from the first idea to the App Store:
 
-it has become my hands-on product lab for **AI-assisted development**, community reviews, analytics, growth, databases, authentication, and running a real platform end to end.
+- **[Koffiework](https://koffie.work)**: a website and iPhone app for finding laptop-friendly cafes with great specialty coffee.
+- **[Malikbaby](https://malikbaby.com)**: a free shared feed tracker for parents and caregivers, on iPhone and the web.
+- **[una mano](https://unamanokeyboard.com)**: an iPhone keyboard that moves toward the thumb you have free.
+
+they have become my hands-on product lab for **AI-assisted development**, community reviews, analytics, growth, subscriptions, databases, authentication, and running real products end to end.
 
 ## background
 
@@ -39,6 +43,6 @@ that mix helps me connect user needs, product strategy, design quality, and tech
 
 i’m especially interested in **AI-native product development**, **automation**, **LLMs**, complex workflows, and products that become genuinely useful in everyday life.
 
-whether it’s banking automation, accessibility technology, or a side project like Koffiework, my focus is the same: build things that are **clear**, **useful**, and **actually used**.
+whether it’s banking automation, accessibility technology, or one of my own apps, my focus is the same: build things that are **clear**, **useful**, and **actually used**.
 
 ![pherkan with cat](/src/assets/img/pherkan_cat.jpeg "photo of pherkan on his laptop with katmer, a british longhair cat")
