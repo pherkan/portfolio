@@ -95,6 +95,27 @@ function getStaticFile(pathname) {
   }) || null;
 }
 
+function isFile(filePath) {
+  try {
+    return fs.statSync(filePath).isFile();
+  } catch (_error) {
+    return false;
+  }
+}
+
+// Returns the page's real path when the request uses another spelling of it, otherwise null.
+function getCanonicalPath(pathname) {
+  if (pathname.endsWith('/index.html')) {
+    return pathname.slice(0, -'index.html'.length);
+  }
+
+  if (pathname.endsWith('/')) return null;
+
+  const requested = safeStaticPath(pathname);
+  if (!requested || !requested.startsWith(SITE_DIR) || isFile(requested)) return null;
+  return isFile(path.join(requested, 'index.html')) ? `${pathname}/` : null;
+}
+
 function serveStatic(req, res, pathname, versioned = false) {
   const filePath = getStaticFile(pathname);
   if (!filePath) {
@@ -178,6 +199,14 @@ const server = http.createServer(async (req, res) => {
         'Content-Type': 'text/plain; charset=utf-8',
         Allow: 'GET, HEAD',
       });
+    }
+
+    // One address per page, so Google does not see copies: www, /index.html and a missing trailing slash all move permanently to the real URL.
+    const host = (req.headers.host || '').toLowerCase();
+    const canonicalPath = getCanonicalPath(pathname);
+    if (host.startsWith('www.') || canonicalPath) {
+      const target = `https://${host.replace(/^www\./, '')}${canonicalPath || pathname}${url.search}`;
+      return send(res, 301, '', { Location: target, 'Cache-Control': 'public, max-age=3600' });
     }
 
     const versioned = url.searchParams.has('v') && /\.(css|js)$/.test(pathname);

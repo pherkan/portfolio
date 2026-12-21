@@ -5,7 +5,11 @@
   <meta name="description" content="{{ metaDescription or renderData.metaDescription or summary or metadata.description }}">
 
   {% set canonicalUrl = canonical or (site.url + page.url) %}
+  {% if noindex or (page.url | isNoindexUrl) %}
+  <meta name="robots" content="noindex, follow">
+  {% else %}
   <link rel="canonical" href="{{ canonicalUrl }}">
+  {% endif %}
 
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"f0def9ef90f8400b97baa4de4e592337"}'></script>
 

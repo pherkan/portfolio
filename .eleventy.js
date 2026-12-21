@@ -41,6 +41,11 @@ module.exports = function (eleventyConfig) {
 
     return collection.slice(0, count);
   });
+  // Pages Google should not list. They stay crawlable (not blocked in robots.txt) so Google can read their noindex tag.
+  const noindexPrefixes = ['/admin/', '/bbq/', '/iftar2026/', '/project-tags/', '/tags/'];
+  const isNoindexUrl = (url = '') => url === '/404.html' || noindexPrefixes.some((prefix) => url.startsWith(prefix));
+  eleventyConfig.addFilter('isNoindexUrl', isNoindexUrl);
+
   eleventyConfig.addFilter('isIndexable', (page) => {
     if (!page || page.data?.draft || page.data?.eleventyExcludeFromCollections) {
       return false;
@@ -51,8 +56,7 @@ module.exports = function (eleventyConfig) {
     if (!url) {
       return false;
     }
-    const excludedPrefixes = ['/admin/', '/bbq/', '/iftar2026/', '/project-tags/', '/tags/'];
-    return url !== '/404.html' && !excludedPrefixes.some((prefix) => url.startsWith(prefix));
+    return !isNoindexUrl(url);
   });
   eleventyConfig.addGlobalData('assetVersion', () => assetVersion);
 
