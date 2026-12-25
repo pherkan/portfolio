@@ -14,7 +14,7 @@ tags:
 previewVideo: "/assets/videos/thumbs/malikbaby.mp4"
 previewPoster: "/assets/videos/thumbs/malikbaby.jpg"
 homeGroup: building
-appIcon: "/assets/img/app-icons/malikbaby.png"
+appIcon: "/assets/img/app-icons/malikbaby-3d.png"
 linkLabel: "malikbaby.com"
 teaser: "a free shared feed tracker for parents"
 liveUrl: "https://malikbaby.com"
